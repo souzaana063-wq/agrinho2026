@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho - Agro é Forte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="logo">
+            <h1>Agrinho</h1>
+            <span>Agro é Forte</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Banner principal -->
+    <section class="banner">
+        <h2>Bem-vindo ao Agrinho!</h2>
+        <p>Inovação e força no campo, para um futuro sustentável.</p>
+        <button onclick="showAlert()">Saiba Mais</button>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre">
+        <h2>Sobre Nós</h2>
+        <p>A Agrinho é referência em tecnologia agrícola e soluções sustentáveis para produtores rurais. Nossa missão é fortalecer o agro com inovação e responsabilidade ambiental.</p>
+    </section>
+
+    <!-- Produtos/Serviços -->
+    <section id="produtos">
+        <h2>Produtos e Serviços</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Tratores Modernos</h3>
+                <p>Equipamentos de alta performance para todas as lavouras.</p>
+            </div>
+            <div class="card">
+                <h3>Sementes Premium</h3>
+                <p>Sementes de alta produtividade e resistência.</p>
+            </div>
+            <div class="card">
+                <h3>Consultoria Agrícola</h3>
+                <p>Planejamento e tecnologia para otimizar sua produção.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria">
+        <h2>Galeria</h2>
+        <div class="gallery">
+            <img src="https://via.placeholder.com/300x200?text=Campo+1" alt="Campo 1">
+            <img src="https://via.placeholder.com/300x200?text=Campo+2" alt="Campo 2">
+            <img src="https://via.placeholder.com/300x200?text=Campo+3" alt="Campo 3">
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+        <h2>Contato</h2>
+        <form id="contactForm">
+            <input type="text" id="nome" placeholder="Seu nome" required>
+            <input type="email" id="email" placeholder="Seu email" required>
+            <textarea id="mensagem" placeholder="Sua mensagem" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 Agrinho. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
